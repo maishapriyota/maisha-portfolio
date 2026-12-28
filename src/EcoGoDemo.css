@@ -1,0 +1,572 @@
+
+.ecogo-app {
+  padding: 90px 6%;
+  background: #f3f6f0;
+  color: #203c2e;
+}
+
+.ecogo-intro {
+  max-width: 650px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.ecogo-eyebrow,
+.ecogo-kicker {
+  color: #60936a;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.ecogo-intro h2 {
+  margin: 12px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 400;
+}
+
+.ecogo-intro > p:last-child {
+  color: #718074;
+  line-height: 1.7;
+}
+
+.ecogo-phone {
+  width: 100%;
+  max-width: 430px;
+  min-height: 730px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 9px solid #1b211d;
+  border-radius: 38px;
+  background: #edf7ef;
+  box-shadow: 0 24px 70px rgba(28, 54, 37, 0.18);
+}
+
+.ecogo-phone-header {
+  padding: 10px 20px 14px;
+  background: #edf7ef;
+}
+
+.ecogo-status {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: #294b34;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.ecogo-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.ecogo-leaf {
+  color: #48a75c;
+  font-size: 1.3rem;
+}
+
+.ecogo-demo-tag {
+  padding: 3px 7px;
+  border-radius: 20px;
+  background: #dcefe0;
+  color: #438350;
+  font-size: 0.55rem;
+  letter-spacing: 0.08em;
+}
+
+.ecogo-screen {
+  min-height: 590px;
+  max-height: 590px;
+  overflow-y: auto;
+  padding: 20px 17px;
+  background: #f4faf5;
+  scrollbar-width: thin;
+}
+
+.ecogo-page {
+  display: grid;
+  gap: 15px;
+}
+
+.ecogo-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ecogo-page h3 {
+  margin: 5px 0;
+  font-size: 1.25rem;
+}
+
+.ecogo-muted {
+  margin: 4px 0;
+  color: #819087;
+  font-size: 0.76rem;
+}
+
+.ecogo-avatar,
+.ecogo-profile-avatar {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dcefe0;
+}
+
+.ecogo-avatar {
+  width: 42px;
+  height: 42px;
+  font-size: 1.3rem;
+}
+
+.ecogo-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ecogo-stat,
+.ecogo-panel,
+.ecogo-impact-total,
+.ecogo-tip-card {
+  padding: 15px;
+  border: 1px solid #e8eee8;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 14px rgba(40, 70, 45, 0.035);
+}
+
+.ecogo-stat {
+  display: grid;
+  gap: 5px;
+}
+
+.ecogo-stat span,
+.ecogo-stat small {
+  color: #819087;
+  font-size: 0.69rem;
+}
+
+.ecogo-stat strong {
+  color: #438653;
+  font-size: 1.22rem;
+}
+
+.ecogo-panel h4,
+.ecogo-goal-panel h4 {
+  margin: 0 0 12px;
+  font-size: 0.86rem;
+}
+
+.ecogo-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.ecogo-panel-heading h4 {
+  margin-bottom: 10px;
+}
+
+.ecogo-panel-heading span {
+  color: #8a988e;
+  font-size: 0.65rem;
+}
+
+.ecogo-chart {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  height: 125px;
+  padding: 8px 0;
+}
+
+.ecogo-chart-labels {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #9aa59c;
+  font-size: 0.56rem;
+  white-space: nowrap;
+}
+
+.ecogo-chart svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ecogo-chart-area {
+  fill: #dcefe0;
+  opacity: 0.9;
+}
+
+.ecogo-chart-line {
+  fill: none;
+  stroke: #55a66a;
+  stroke-width: 2;
+}
+
+.ecogo-chart-dot {
+  fill: #55a66a;
+}
+
+.ecogo-chart-days {
+  display: flex;
+  justify-content: space-between;
+  color: #9aa59c;
+  font-size: 0.58rem;
+}
+
+.ecogo-history-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 0;
+  border-top: 1px solid #edf1ed;
+  color: #526457;
+  font-size: 0.73rem;
+}
+
+.ecogo-history-icon {
+  color: #59a56a;
+}
+
+.ecogo-history-check {
+  margin-left: auto;
+  color: #4a9d5d;
+}
+
+.ecogo-scan-page {
+  padding-top: 12px;
+}
+
+.ecogo-input-label {
+  margin-bottom: -9px;
+  color: #607466;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.ecogo-search-input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce8dd;
+  border-radius: 10px;
+  background: white;
+  color: #294b34;
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.ecogo-primary-button,
+.ecogo-secondary-button {
+  width: 100%;
+  padding: 12px 15px;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ecogo-primary-button {
+  background: #4caf60;
+  color: white;
+}
+
+.ecogo-primary-button:hover {
+  background: #3d9851;
+}
+
+.ecogo-secondary-button {
+  background: #e5eae5;
+  color: #536457;
+}
+
+.ecogo-product-result {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 20px 15px;
+  border: 1px solid #e6eee6;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+}
+
+.ecogo-product-image {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 13px;
+  background: #f1f5ed;
+  font-size: 3rem;
+}
+
+.ecogo-product-result h4 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.ecogo-product-result p {
+  margin: 0;
+  color: #87948a;
+  font-size: 0.7rem;
+}
+
+.ecogo-product-result .ecogo-product-co2 {
+  color: #438653;
+  font-weight: 700;
+}
+
+.ecogo-empty-result {
+  padding: 25px 12px;
+  border-radius: 14px;
+  background: white;
+  text-align: center;
+}
+
+.ecogo-empty-result span {
+  color: #79a883;
+  font-size: 2rem;
+}
+
+.ecogo-empty-result p {
+  margin: 5px;
+}
+
+.ecogo-empty-result small,
+.ecogo-feedback {
+  color: #718074;
+  font-size: 0.72rem;
+}
+
+.ecogo-feedback {
+  margin: 0;
+  text-align: center;
+}
+
+.ecogo-profile {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  padding: 8px 0 12px;
+  text-align: center;
+}
+
+.ecogo-profile-avatar {
+  width: 76px;
+  height: 76px;
+  margin-bottom: 5px;
+  font-size: 2.2rem;
+}
+
+.ecogo-profile h3 {
+  margin: 0;
+}
+
+.ecogo-profile-saving {
+  color: #4d9a5d;
+  font-size: 0.78rem;
+}
+
+.ecogo-milestone-chart {
+  display: flex;
+  align-items: end;
+  justify-content: space-around;
+  height: 115px;
+  padding: 12px 8px 0;
+  border-bottom: 1px solid #e9eee9;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 27px,
+    #edf2ed 28px
+  );
+}
+
+.ecogo-milestone-bar {
+  width: 8%;
+  height: 4px;
+  border-radius: 8px 8px 0 0;
+  background: #9dcba5;
+}
+
+.ecogo-milestone-bar.tall {
+  height: 85%;
+  background: #55a66a;
+}
+
+.ecogo-goal-panel {
+  text-align: center;
+}
+
+.ecogo-goal-panel h4 {
+  color: #4a965a;
+  font-size: 1.05rem;
+}
+
+.ecogo-goal-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e8eee8;
+}
+
+.ecogo-goal-progress {
+  width: 85.1%;
+  height: 100%;
+  border-radius: inherit;
+  background: #4caf60;
+}
+
+.ecogo-goal-panel p {
+  margin-bottom: 0;
+  color: #8a988e;
+  font-size: 0.68rem;
+}
+
+.ecogo-badges {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ecogo-badges span {
+  padding: 9px 12px;
+  border-radius: 20px;
+  background: #e6f2e7;
+  color: #4d7955;
+  font-size: 0.7rem;
+}
+
+.ecogo-impact-total {
+  display: grid;
+  gap: 8px;
+}
+
+.ecogo-impact-total span {
+  color: #4d965c;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.ecogo-impact-total strong {
+  font-size: 1.7rem;
+}
+
+.ecogo-impact-total small {
+  color: #87948a;
+  font-size: 0.7rem;
+}
+
+.ecogo-equivalent {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 0;
+  border-top: 1px solid #edf1ed;
+}
+
+.ecogo-equivalent > span {
+  font-size: 1.35rem;
+}
+
+.ecogo-equivalent div {
+  display: grid;
+  gap: 3px;
+}
+
+.ecogo-equivalent strong {
+  font-size: 0.85rem;
+}
+
+.ecogo-equivalent small {
+  color: #829087;
+  font-size: 0.68rem;
+}
+
+.ecogo-disclaimer {
+  margin-bottom: 0;
+  color: #8a968c;
+  font-size: 0.62rem;
+  line-height: 1.5;
+}
+
+.ecogo-tip-card span {
+  color: #4d965c;
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.ecogo-tip-card p {
+  margin-bottom: 0;
+  color: #66766b;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.ecogo-bottom-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 11px 5px 13px;
+  border-top: 1px solid #e1ebe2;
+  background: white;
+}
+
+.ecogo-bottom-nav button {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 5px 2px;
+  border: 0;
+  background: transparent;
+  color: #9aa79d;
+  font: inherit;
+  font-size: 0.61rem;
+  cursor: pointer;
+}
+
+.ecogo-bottom-nav button.selected {
+  color: #439456;
+  font-weight: 800;
+}
+
+.ecogo-nav-icon {
+  font-size: 1.2rem;
+}
+
+.ecogo-demo-disclaimer {
+  max-width: 500px;
+  margin: 20px auto 0;
+  color: #849087;
+  text-align: center;
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .ecogo-app {
+    padding: 65px 4%;
+  }
+
+  .ecogo-phone {
+    border-width: 6px;
+    border-radius: 29px;
+  }
+
+  .ecogo-screen {
+    min-height: 570px;
+    max-height: 570px;
+  }
+}
