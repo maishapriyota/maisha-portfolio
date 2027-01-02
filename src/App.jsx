@@ -61,28 +61,25 @@ const experiences = [
 
 const education = [
   {
-    period: "2026 — 2028",
-    institution: "University of Münster",
-    degree: "MSc Information Systems",
-    detail:
-      "Specialisation in Data Science. Exploring data-driven systems, analytical methods and information technology.",
-    status: "Current",
-  },
-  {
-    period: "2025 — 2026",
-    institution: "Université de Technologie de Compiègne",
-    degree: "European Mobility Master's Studies",
-    detail:
-      "Sustainable Systems Engineering studies, including Scientific Machine Learning, Experimental Data Analysis, Stochastic Modelling and Scientific Computing Tools.",
-    status: "Mobility studies",
-  },
-  {
     period: "2021 — 2025",
     institution: "University of Pécs",
     degree: "BSc Computer Science Engineering",
     detail:
-      "CGPA 4.7/5.0, top 1% of the class, academic honours and Student Excellence Award.",
-    status: "Completed",
+      "CGPA 4.7/5.0, top 1% of the class, valedictorian speaker, academic honours and Student Excellence Award.",
+  },
+  {
+    period: "2017 — 2019",
+    institution: "Viqarunnisa Noon College",
+    degree: "Higher Secondary School Certificate",
+    detail:
+      "GPA 5.0/5.0 (90%); Assistant Head Girl; Cultural Club President; Regional Champion, National Merit Search; Runner-up, National Robotics Olympiad.",
+  },
+  {
+    period: "2007 — 2017",
+    institution: "Viqarunnisa Noon School",
+    degree: "Secondary School Certificate",
+    detail:
+      "GPA 5.0/5.0 (90%); class captain from Classes 1–10.",
   },
 ];
 
@@ -127,7 +124,7 @@ function App() {
             </h1>
 
             <p className="hero-lead">
-              I'm Maisha Muhsana — a computer science graduate and
+              I'm Maisha Maimuna — a computer science graduate and
               Information Systems master's student interested in using
               technology, data and research to solve meaningful problems.
             </p>
@@ -143,7 +140,7 @@ function App() {
 
             <div className="hero-location">
               <span className="location-dot" />
-              Münster, Germany · Originally from Bangladesh
+              Budapest - Hungary · Originally from Bangladesh
             </div>
           </div>
 
@@ -190,8 +187,7 @@ function App() {
               to turn that curiosity into practical skills.
             </p>
             <p>
-              Since then, I have explored sustainable systems in France,
-              continued into Data Science in Germany, contributed to research,
+              Since then, I have explored sustainable systems, contributed to research,
               built a sustainability platform, supported students and led
               community-focused initiatives.
             </p>
@@ -314,7 +310,7 @@ function App() {
 
           <div className="ecogo-live-heading">
             <span className="eyebrow">INTERACTIVE PROJECT WALKTHROUGH</span>
-            <h3>Don't just read about it. Explore it.</h3>
+            <h3>Explore it here</h3>
             <p>
               Try the EcoGo experience. Explore the dashboard, search for
               products, discover milestones and see the impact screens.
@@ -412,13 +408,11 @@ function App() {
         </section>
 
         <section className="future-section section-pad">
-          <span className="eyebrow">05 / WHAT COMES NEXT</span>
-          <h2>Curious about <em>what we can discover.</em></h2>
+          
+         
           <p>
-            I want to keep working where computing, data, scientific questions
-            and collaboration meet. CERN represents an opportunity to learn
-            from ambitious research environments and contribute my
-            interdisciplinary perspective.
+            I want to keep working where computing, data, communication engineering
+            and collaboration meet.
           </p>
           <a className="button button-light" href="#contact">
             Let's start a conversation ↗
